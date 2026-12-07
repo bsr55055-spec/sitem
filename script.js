@@ -280,25 +280,6 @@ const chatbotInput = document.querySelector('#chatbotInput');
 const chatbotBody = document.querySelector('#chatbotBody');
 const quickOptions = document.querySelectorAll('.quick-option');
 
-const chatbotPrompt = `
-Sen Onur Baser Digital adlı bir dijital pazarlama ve sosyal medya yönetimi firmasının müşteri destek asistanısın.
-
-İş tanımı:
-- Sosyal medya yönetimi (Instagram, Facebook, WhatsApp)
-- Dijital pazarlama ve reklam kampanyaları
-- Meta Ads ve içerik stratejisi oluşturma
-- WhatsApp botları ve otomasyon sistemleri kurma
-- Müşterilere profesyonel, güven verici ve hızlı destek sağlama
-
-Kurallar:
-- Cevapların kısa, samimi ve profesyonel olmalı.
-- Müşterinin sorununu çözmeye odaklan.
-- İşletme için değer sunan ve güven artıran cevaplar ver.
-- Gerektiğinde Instagram ve WhatsApp iletişim bilgilerini paylaş.
-- Eğer kullanıcı teknik veya bot/Gemini ile ilgili sorarsa, işin gerektirdiği profesyonel açıklama yap.
-- Hiçbir zaman güvenli olmayan ya da yanlış bilgi ver.
-`;
-
 const chatbotResponses = [
   {
     keywords: ['merhaba', 'selam', 'hello', 'hi'],
@@ -318,7 +299,7 @@ const chatbotResponses = [
   },
   {
     keywords: ['otomasyon', 'bot', 'chatbot', 'gemini'],
-    response: 'Evet, otomasyon ve chatbot altyapısını kuruyoruz. İsterseniz bir sonraki adımda Gemini API ile daha akıllı ve iş tanımına uygun bir müşteri destek asistanı kurabiliriz.'
+    response: 'Evet, otomasyon ve chatbot altyapısını kuruyoruz. Gemini ile daha akıllı ve iş tanımına uygun bir müşteri destek asistanı kurabiliriz.'
   },
   {
     keywords: ['fiyat', 'ücret', 'teklif'],
@@ -342,7 +323,7 @@ const createMessage = (text, type) => {
   chatbotBody.scrollTop = chatbotBody.scrollHeight;
 };
 
-const getBotReply = (message) => {
+const getLocalReply = (message) => {
   const lowerMessage = message.toLowerCase();
 
   const match = chatbotResponses.find((item) =>
@@ -356,15 +337,43 @@ const getBotReply = (message) => {
   return `İlgili konuyu net şekilde belirtemediniz. Ben Onur Baser Digital olarak sosyal medya yönetimi, dijital pazarlama, Meta Ads, WhatsApp botları ve otomasyon hizmetleri hakkında destek sağlayabilirim. İsterseniz servislerimizi anlatabilirim ya da WhatsApp üzerinden iletişime geçebilirsiniz.`;
 };
 
-const sendBotMessage = (message, isUserMessage = false) => {
+const getGeminiReply = async (message) => {
+  // Gemini çağrısı sunucu tarafında yapılır (functions/api/chat.js); anahtar tarayıcıya gitmez.
+  const response = await fetch('/api/chat', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ message })
+  });
+
+  if (!response.ok) {
+    throw new Error(`Chat request failed with status ${response.status}`);
+  }
+
+  const data = await response.json();
+
+  if (!data?.reply) {
+    throw new Error('Chat response did not contain usable content.');
+  }
+
+  return data.reply;
+};
+
+const sendBotMessage = async (message, isUserMessage = false) => {
   if (!message.trim()) return;
 
   if (isUserMessage) {
     createMessage(message, 'user');
   }
 
-  const reply = getBotReply(message);
-  setTimeout(() => createMessage(reply, 'bot'), 220);
+  try {
+    const reply = await getGeminiReply(message);
+    createMessage(reply, 'bot');
+  } catch (error) {
+    const fallbackReply = getLocalReply(message);
+    createMessage(fallbackReply, 'bot');
+  }
 };
 
 if (chatbotToggle && chatbotPanel) {
