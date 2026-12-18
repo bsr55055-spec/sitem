@@ -275,20 +275,48 @@ if (navToggle && siteNav) {
 const contactForm = document.querySelector('#contactForm');
 
 if (contactForm) {
+  // Form mesajı, doldurulmuş hâliyle WhatsApp'a gönderilir.
   contactForm.addEventListener('submit', (event) => {
     event.preventDefault();
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+
+    const text =
+      `Merhaba Onur Baser Digital, web sitenizden teklif almak istiyorum.\n\n` +
+      `Ad: ${name}\nE-posta: ${email}\n\nMesaj: ${message}`;
+
+    if (window.trackEvent) {
+      window.trackEvent('Lead', { content_name: 'Teklif Formu' });
+    }
+
+    window.open(`https://wa.me/905362397505?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+
     const button = contactForm.querySelector('button');
     const originalText = button.textContent;
-    button.textContent = 'Mesajınız Gönderildi';
+    button.textContent = 'WhatsApp açıldı, gönder\'e basın';
     button.disabled = true;
 
     setTimeout(() => {
       button.textContent = originalText;
       button.disabled = false;
       contactForm.reset();
-    }, 1800);
+    }, 4000);
   });
 }
+
+// WhatsApp ve Instagram bağlantılarına tıklamaları Pixel'e "Contact" olarak bildir.
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href]');
+  if (!link || !window.trackEvent) return;
+
+  if (link.href.includes('wa.me')) {
+    window.trackEvent('Contact', { content_name: 'WhatsApp' });
+  } else if (link.href.includes('instagram.com')) {
+    window.trackEvent('Contact', { content_name: 'Instagram' });
+  }
+});
 
 const chatbotToggle = document.querySelector('.chatbot-toggle');
 const chatbotPanel = document.querySelector('.chatbot-panel');
