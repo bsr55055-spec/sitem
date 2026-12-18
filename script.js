@@ -4,7 +4,7 @@ const stats = [
   { value: '24/7', label: 'Otomasyon Desteği' }
 ];
 
-const brands = ['Instagram', 'Facebook', 'Meta Ads', 'WhatsApp', 'Canva', 'Chatbot'];
+const brands = ['Instagram', 'Facebook', 'Meta Ads', 'Google Ads', 'SEO', 'WhatsApp', 'Canva', 'Chatbot'];
 
 const services = [
   {
@@ -42,6 +42,18 @@ const services = [
     title: 'Otomasyon Sistemleri',
     description:
       'İş süreçlerinizi kolaylaştıran otomasyon kurulumları, CRM entegreleri, veri toplama ve iş akışı optimizasyonu.'
+  },
+  {
+    icon: '🔎',
+    title: 'Google Ads Yönetimi',
+    description:
+      'Arama, görüntülü reklam ve YouTube kampanyaları; anahtar kelime araştırması, dönüşüm takibi ve bütçe optimizasyonu ile Google\'da sizi arayan müşteriye ulaşın.'
+  },
+  {
+    icon: '🌐',
+    title: 'SEO (Arama Motoru Optimizasyonu)',
+    description:
+      'Site içi ve teknik SEO, anahtar kelime stratejisi, içerik optimizasyonu ve Google Haritalar / İşletme Profili ile aramalarda üst sıralara çıkın.'
   }
 ];
 
@@ -90,6 +102,12 @@ const projects = [
     title: 'E-ticaret Marka Büyütme',
     description: 'Kampanyaları ve içerik stratejisini düzenleyerek takipçi ve satış artışı sağladık.',
     visual: 'visual-three'
+  },
+  {
+    tag: 'Google Ads + SEO',
+    title: 'Yerel İşletme Google Görünürlüğü',
+    description: 'Google Ads arama kampanyaları ve SEO çalışmasıyla aramalarda üst sıralara çıkarak web sitesi trafiğini ve müşteri taleplerini artırdık.',
+    visual: 'visual-four'
   }
 ];
 
@@ -287,7 +305,11 @@ const chatbotResponses = [
   },
   {
     keywords: ['hizmet', 'yapıyorsunuz', 'ne yapıyorsunuz', 'sizin işiniz'],
-    response: 'Biz Instagram, Facebook ve WhatsApp için sosyal medya yönetimi, dijital pazarlama, Meta Ads yönetimi, içerik stratejisi ve otomasyon çözümleri sunuyoruz.'
+    response: 'Biz Instagram, Facebook ve WhatsApp için sosyal medya yönetimi, dijital pazarlama, Meta Ads ve Google Ads yönetimi, SEO, içerik stratejisi ve otomasyon çözümleri sunuyoruz.'
+  },
+  {
+    keywords: ['google', 'seo', 'arama motoru', 'reklam'],
+    response: 'Google Ads ile arama, görüntülü reklam ve YouTube kampanyalarınızı yönetiyor; SEO çalışmasıyla web sitenizi ve Google İşletme Profilinizi aramalarda üst sıralara taşıyoruz. Detaylı bilgi için WhatsApp: 0536 239 75 05.'
   },
   {
     keywords: ['instagram', 'insta'],
