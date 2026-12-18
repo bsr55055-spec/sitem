@@ -1,6 +1,6 @@
 const stats = [
   { value: '+150', label: 'Başarı Hikayesi' },
-  { value: '+4 Yıl', label: 'Deneyim' },
+  { value: '+6 Yıl', label: 'Deneyim' },
   { value: '24/7', label: 'Otomasyon Desteği' }
 ];
 
