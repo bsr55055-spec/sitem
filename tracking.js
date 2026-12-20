@@ -1,7 +1,7 @@
 // Meta Pixel
 // Meta Olay Yöneticisi'ndeki Pixel numaranızı (ör. '123456789012345') aşağıya yazın.
 // Boş bırakılırsa Pixel hiç yüklenmez.
-const META_PIXEL_ID = '';
+const META_PIXEL_ID = '1103457608537684';
 
 if (META_PIXEL_ID) {
   !(function (f, b, e, v, n, t, s) {
