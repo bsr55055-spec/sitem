@@ -1,0 +1,89 @@
+SLUG=google-ads
+NAME=Google Ads Yönetimi
+TITLE=Google Ads Yönetimi | Google Reklam Ajansı – Onur Baser Digital
+DESC=Google Ads arama, görüntülü, YouTube ve Performance Max kampanyalarınızı yönetiyoruz. Anahtar kelime araştırması, dönüşüm takibi ve bütçe optimizasyonu.
+H1=Google Ads Yönetimi: Sizi arayan müşterinin karşısına ilk siz çıkın
+LEAD=Müşterileriniz şu anda Google'da hizmetinizi arıyor. Doğru anahtar kelimeler, güçlü reklam metinleri ve dönüşüm takibiyle Google Ads kampanyalarınızı gereksiz tıklamalara değil, gerçek müşteri taleplerine yönlendiriyoruz.
+SERVICE=Google Ads Reklam Yönetimi
+---BODY---
+          <h2>Google Ads nedir?</h2>
+          <p>
+            <strong>Google Ads</strong>, işletmenizi Google arama sonuçlarında, YouTube'da, Gmail'de ve milyonlarca web
+            sitesinde reklamla göstermenizi sağlayan Google'ın reklam platformudur. En büyük avantajı, reklamınızın
+            <strong>tam o anda sizin hizmetinizi arayan</strong> kişilere gösterilmesidir. Örneğin biri
+            "en yakın diş kliniği" ya da "kombi servisi" diye arattığında, reklamınız sonuçların en üstünde yer alabilir.
+          </p>
+          <p>
+            Google Ads'de tıklama başına ödeme yaparsınız; ancak yanlış anahtar kelimeler, eksik negatif kelime listesi ve
+            kurulmamış dönüşüm takibi bütçenin alakasız aramalara harcanmasına neden olur. <strong>Google Ads yönetimi</strong>
+            hizmetimizde bu kayıpları önleyip bütçenizi müşteri getiren aramalara odaklıyoruz.
+          </p>
+
+          <h2>Google Ads yönetimi kapsamında neler yapıyoruz?</h2>
+          <div class="feature-grid">
+            <div>
+              <h3>Anahtar kelime araştırması</h3>
+              <p>Müşterilerinizin gerçekte ne arattığını analiz edip satın alma niyeti yüksek kelimeleri belirliyoruz.</p>
+            </div>
+            <div>
+              <h3>Negatif kelime yönetimi</h3>
+              <p>Alakasız aramaları (örneğin bedava, iş ilanı, nasıl yapılır) engelleyerek bütçe israfını önlüyoruz.</p>
+            </div>
+            <div>
+              <h3>Reklam metinleri ve uzantılar</h3>
+              <p>Tıklanma oranı yüksek başlıklar yazıyor; arama, site bağlantısı, konum ve fiyat uzantılarını ekliyoruz.</p>
+            </div>
+            <div>
+              <h3>Dönüşüm takibi</h3>
+              <p>Google Etiketi ve Google Analytics 4 ile telefon aramalarını, formları ve WhatsApp tıklamalarını ölçüyoruz.</p>
+            </div>
+            <div>
+              <h3>Teklif ve bütçe stratejisi</h3>
+              <p>Kampanya hedefine göre teklif stratejisini seçip maliyeti düşüren düzenli optimizasyonlar yapıyoruz.</p>
+            </div>
+            <div>
+              <h3>Raporlama</h3>
+              <p>Hangi kelimenin kaç tıklama ve kaç müşteri getirdiğini açıkça gösteren raporlar paylaşıyoruz.</p>
+            </div>
+          </div>
+
+          <h2>Yönettiğimiz Google Ads kampanya türleri</h2>
+          <ul>
+            <li><strong>Arama ağı kampanyaları:</strong> Google arama sonuçlarında metin reklamlarla hizmetinizi arayanlara ulaşın.</li>
+            <li><strong>Performance Max:</strong> Arama, YouTube, Görüntülü Reklam Ağı, Gmail ve Haritalar'da tek kampanyayla görünürlük.</li>
+            <li><strong>Görüntülü reklam ağı:</strong> Milyonlarca web sitesinde banner reklamlarla marka bilinirliği ve yeniden pazarlama.</li>
+            <li><strong>YouTube reklamları:</strong> Video reklamlarla hedef kitlenize görsel olarak ulaşın.</li>
+            <li><strong>Yerel kampanyalar:</strong> Google Haritalar ve yakınımdaki aramalarında işletmenizi öne çıkarın.</li>
+          </ul>
+
+          <h2>Çalışma sürecimiz</h2>
+          <ol>
+            <li><strong>Analiz:</strong> Sektörünüzü, rakiplerinizi ve hedef aramaları inceleyip tahmini maliyetleri çıkarıyoruz.</li>
+            <li><strong>Hesap ve takip kurulumu:</strong> Google Ads hesabı, dönüşüm etiketleri ve Analytics bağlantısını kuruyoruz.</li>
+            <li><strong>Kampanya yapısı:</strong> Hizmet bazlı reklam grupları, anahtar kelimeler ve reklam metinlerini hazırlıyoruz.</li>
+            <li><strong>Yayın ve optimizasyon:</strong> Arama terimleri raporunu düzenli inceleyip negatif kelime ve teklif ayarlarını güncelliyoruz.</li>
+            <li><strong>Raporlama ve büyüme:</strong> Kazandıran kampanyaları ölçeklendirip yeni fırsatları birlikte planlıyoruz.</li>
+          </ol>
+
+          <h2>Google Ads mi, SEO mu?</h2>
+          <p>
+            Google Ads <strong>hızlı sonuç</strong> getirir: kampanya yayına girdiği gün aramalarda görünmeye başlarsınız,
+            ancak reklam durduğunda görünürlük de durur. <a href="/seo/">SEO çalışması</a> ise zaman alır ama kalıcı ve
+            tıklama başına ücret ödemediğiniz organik trafik sağlar. En verimli yaklaşım, SEO sonuçları oturana kadar
+            Google Ads ile müşteri kazanmak ve uzun vadede ikisini birlikte yürütmektir. Henüz arama yapmayan kişilerde
+            talep oluşturmak için ise <a href="/meta-ads/">Meta Ads</a> tamamlayıcı bir kanaldır.
+          </p>
+
+          <h2>Google Ads fiyatları nasıl belirlenir?</h2>
+          <p>
+            Maliyet; Google'a ödenen <strong>reklam bütçesi</strong> ve kampanya yönetimi için alınan
+            <strong>hizmet ücretinden</strong> oluşur. Tıklama maliyetleri sektöre ve rekabete göre büyük farklılık gösterir;
+            bu yüzden önce sizin sektörünüz için anahtar kelime ve maliyet analizi yapıyor, ardından ihtiyacınıza uygun bütçe
+            ve hizmet teklifini sunuyoruz. Reklam bütçesi doğrudan Google'a, sizin hesabınızdan ödenir.
+          </p>
+---FAQ---
+Google Ads için ne kadar bütçe ayırmalıyım?|Bütçe, sektörünüzdeki tıklama maliyetlerine ve hedeflediğiniz müşteri sayısına bağlıdır. Ön görüşmede anahtar kelime analizi yaparak sektörünüz için gerçekçi bir başlangıç bütçesi öneriyoruz.
+Reklamım Google'da ne zaman görünür?|Kampanya onaylandıktan sonra genellikle aynı gün yayına girer. Optimizasyon ve dönüşüm verisinin oturması ise birkaç hafta sürer.
+Tıklama başına ne kadar ödeyeceğim?|Tıklama maliyeti anahtar kelimenin rekabetine, reklam kalitesine ve hedef bölgeye göre değişir. Kaliteli reklam metinleri ve iyi kurgulanmış kampanyalar aynı tıklamayı daha düşük maliyetle almanızı sağlar.
+Google Ads hesabı bana mı ait olacak?|Evet. Hesap ve tüm veriler sizin adınıza açılır ve sizde kalır; biz yönetici erişimiyle çalışırız.
+Sadece telefonla arama almak istiyorum, mümkün mü?|Evet. Arama öğeleri ve yalnızca arama odaklı kampanyalarla müşterilerin reklamdan doğrudan sizi aramasını sağlayabilir, gelen aramaları dönüşüm olarak ölçebiliriz.

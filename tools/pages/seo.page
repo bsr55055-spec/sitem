@@ -1,0 +1,77 @@
+SLUG=seo
+NAME=SEO Hizmeti
+TITLE=SEO Hizmeti | Arama Motoru Optimizasyonu Danışmanlığı – Onur Baser Digital
+DESC=Teknik SEO, site içi optimizasyon, anahtar kelime stratejisi, içerik ve Google İşletme Profili çalışmalarıyla web sitenizi Google'da üst sıralara taşıyoruz.
+H1=SEO Hizmeti: Google'da üst sıralara çıkın, reklamsız müşteri kazanın
+LEAD=Google'da ilk sayfada değilseniz, müşterileriniz rakiplerinizi buluyor. Teknik düzenlemeler, doğru anahtar kelimeler ve kaliteli içerikle web sitenizin organik görünürlüğünü artırıyor, tıklama başına ücret ödemeden sürekli ziyaretçi kazandırıyoruz.
+SERVICE=SEO (Arama Motoru Optimizasyonu) Hizmeti
+---BODY---
+          <h2>SEO nedir ve neden önemlidir?</h2>
+          <p>
+            <strong>SEO (Search Engine Optimization – Arama Motoru Optimizasyonu)</strong>, web sitenizin Google gibi
+            arama motorlarında ilgili aramalarda daha üst sıralarda çıkması için yapılan teknik, içerik ve otorite
+            çalışmalarının tamamıdır. Google'da yapılan aramaların büyük kısmında kullanıcılar ilk sayfadaki sonuçlara
+            tıklar; ikinci sayfaya geçen kullanıcı sayısı oldukça azdır.
+          </p>
+          <p>
+            Reklamdan farklı olarak SEO ile gelen ziyaretçiler için tıklama başına ücret ödemezsiniz. Doğru yapılan bir
+            SEO çalışması zamanla <strong>kalıcı ve sürekli büyüyen</strong> bir müşteri kaynağına dönüşür. Bu yüzden SEO,
+            dijital pazarlamada en yüksek uzun vadeli getiriye sahip yatırımlardan biridir.
+          </p>
+
+          <h2>SEO çalışması kapsamında neler yapıyoruz?</h2>
+          <div class="feature-grid">
+            <div>
+              <h3>SEO analizi</h3>
+              <p>Sitenizin mevcut durumunu, teknik hatalarını, sıralamalarını ve rakiplerinizi detaylı inceliyoruz.</p>
+            </div>
+            <div>
+              <h3>Anahtar kelime stratejisi</h3>
+              <p>Müşterilerinizin aradığı, satın alma niyeti taşıyan kelimeleri belirleyip her sayfaya doğru kelimeyi eşleştiriyoruz.</p>
+            </div>
+            <div>
+              <h3>Teknik SEO</h3>
+              <p>Site hızı, mobil uyumluluk, site haritası, robots.txt, yönlendirmeler, yapısal veri ve dizine eklenme sorunlarını çözüyoruz.</p>
+            </div>
+            <div>
+              <h3>Site içi optimizasyon</h3>
+              <p>Başlık ve açıklama etiketleri, başlık hiyerarşisi, iç bağlantılar, görsel optimizasyonu ve URL yapısını düzenliyoruz.</p>
+            </div>
+            <div>
+              <h3>İçerik üretimi</h3>
+              <p>Hizmet sayfaları ve blog yazılarıyla kullanıcıların sorularına cevap veren, Google'ın öne çıkardığı içerikler hazırlıyoruz.</p>
+            </div>
+            <div>
+              <h3>Yerel SEO</h3>
+              <p>Google İşletme Profili optimizasyonu, Haritalar görünürlüğü ve yerel aramalarda öne çıkma çalışmaları yapıyoruz.</p>
+            </div>
+          </div>
+
+          <h2>SEO çalışma sürecimiz</h2>
+          <ol>
+            <li><strong>Analiz ve hedef belirleme:</strong> Teknik tarama, anahtar kelime ve rakip analizi yapıyoruz.</li>
+            <li><strong>Teknik düzeltmeler:</strong> Google'ın sitenizi doğru taramasını ve dizine eklemesini engelleyen sorunları gideriyoruz.</li>
+            <li><strong>Sayfa optimizasyonu:</strong> Mevcut sayfaları hedef kelimelere göre yeniden düzenliyoruz.</li>
+            <li><strong>İçerik planı:</strong> Yeni hizmet sayfaları ve düzenli blog içerikleri yayınlıyoruz.</li>
+            <li><strong>Takip ve raporlama:</strong> Google Search Console ve Analytics ile sıralama, tıklama ve trafik değişimini aylık raporluyoruz.</li>
+          </ol>
+
+          <h2>SEO ile Google Ads'i birlikte kullanmak</h2>
+          <p>
+            SEO'nun etkisi zaman içinde artar ve kalıcıdır; ancak ilk sonuçlar birkaç ay sürer. Bu süreçte müşteri kaybı
+            yaşamamak için <a href="/google-ads/">Google Ads</a> kampanyalarıyla hızlı görünürlük sağlamak ve reklam
+            verilerinden hangi kelimelerin müşteri getirdiğini öğrenerek SEO stratejisini güçlendirmek en verimli yöntemdir.
+          </p>
+
+          <h2>SEO fiyatları nasıl belirlenir?</h2>
+          <p>
+            SEO genellikle aylık sürdürülen bir hizmettir. Ücret; sitenizin büyüklüğüne, teknik durumuna, hedeflenen anahtar
+            kelimelerin rekabetine ve aylık içerik ihtiyacına göre belirlenir. Ücretsiz ön analizden sonra sitenize özel
+            çalışma planı ve teklif sunuyoruz.
+          </p>
+---FAQ---
+SEO sonuçları ne zaman görülür?|Teknik düzeltmelerin ve içerik çalışmalarının etkisi genellikle 2-3 ay içinde görülmeye başlar. Rekabetçi kelimelerde kalıcı üst sıralara yerleşmek 4-6 ay veya daha uzun sürebilir.
+Google'da ilk sırayı garanti ediyor musunuz?|Hayır. Google'ın sıralama algoritması kimsenin kontrolünde değildir ve sıralama garantisi veren hizmetlere şüpheyle yaklaşılmalıdır. Biz ölçülebilir hedefler koyuyor ve ilerlemeyi her ay şeffaf şekilde raporluyoruz.
+Web sitem yoksa SEO yapılabilir mi?|SEO için bir web sitesi gerekir. Siteniz yoksa ihtiyacınıza uygun, SEO uyumlu bir site kurulumu için de destek verebiliriz. Bu arada Google İşletme Profili ile yerel aramalarda görünür olmaya başlayabilirsiniz.
+SEO çalışması bittikten sonra sıralamalar düşer mi?|Rakipler ve Google algoritması sürekli değiştiği için SEO bir kerelik değil, süreklilik isteyen bir çalışmadır. Yapılan teknik ve içerik çalışmaları kalıcıdır; ancak yeni içerik ve takip olmadan rakipler zamanla öne geçebilir.
+Yerel SEO nedir?|Yerel SEO, işletmenizin şehir veya ilçe bazlı aramalarda ve Google Haritalar'da öne çıkması için yapılan çalışmalardır. Google İşletme Profili, yerel anahtar kelimeler ve müşteri yorumları bu çalışmanın temelidir.
