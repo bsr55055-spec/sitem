@@ -1,0 +1,149 @@
+SLUG=instagram-reklami-nasil-verilir
+TITLE=Instagram Reklamı Nasıl Verilir? Adım Adım Rehber (2027) – Onur Baser Digital
+DESC=Instagram reklamı vermek için gerekenler, Meta Reklam Yöneticisi'nde kampanya kurulumu, hedefleme, bütçe, reklam boyutları ve sık yapılan hatalar. Adım adım rehber.
+H1=Instagram reklamı nasıl verilir? Adım adım rehber (2027)
+LEAD=Instagram'da reklam vermek sanıldığı kadar zor değil; ama doğru kurulmayan bir kampanya bütçenizi hızla tüketebilir. Bu rehberde hesabınızı hazırlamaktan ilk reklamınızı yayına almaya kadar tüm adımları anlatıyoruz.
+DATE=2026-12-28
+SERVICE=/meta-ads/|Meta Ads Yönetimi
+---BODY---
+          <p>
+            Instagram reklamları Meta'nın reklam sistemi üzerinden yayınlanır. Yani Instagram'da reklam vermek,
+            aslında <strong>Meta Ads</strong> (eski adıyla Facebook reklamları) kullanmak demektir. İki yolunuz var:
+            Instagram uygulamasındaki <em>Öne Çıkar</em> butonu ya da çok daha fazla kontrol sunan
+            <strong>Meta Reklam Yöneticisi (Ads Manager)</strong>. Bu rehberde ikisini de anlatıyor, işletmeler için
+            neden Reklam Yöneticisi'ni önerdiğimizi açıklıyoruz.
+          </p>
+
+          <h2>Instagram reklamı vermek için neler gerekir?</h2>
+          <p>Başlamadan önce şu dört şeyin hazır olması gerekir:</p>
+          <ol>
+            <li><strong>Profesyonel Instagram hesabı:</strong> Kişisel hesapla reklam veremezsiniz. Instagram'da <em>Ayarlar → Hesap türü ve araçlar → Profesyonel hesaba geç</em> yolunu izleyerek hesabınızı <em>İşletme</em> hesabına çevirin. Ücretsizdir.</li>
+            <li><strong>Facebook sayfası:</strong> Reklam Yöneticisi'ni kullanmak için Instagram hesabınızın bir Facebook sayfasına bağlı olması gerekir. Bağlantıyı Hesaplar Merkezi veya Meta Business Suite üzerinden yapabilirsiniz.</li>
+            <li><strong>Meta Business hesabı (önerilir):</strong> business.facebook.com üzerinden açacağınız işletme portföyü; reklam hesabı, sayfa, Instagram ve Pixel'i tek yerden yönetmenizi sağlar.</li>
+            <li><strong>Ödeme yöntemi:</strong> Reklam hesabına bir banka veya kredi kartı eklemeniz gerekir. Harcamalar bu karttan tahsil edilir.</li>
+          </ol>
+
+          <h2>Yöntem 1: Instagram'dan Öne Çıkar ile hızlı reklam</h2>
+          <p>
+            En kolay yol, mevcut bir gönderinizi doğrudan Instagram uygulamasından öne çıkarmaktır. Gönderinin altındaki
+            <strong>Gönderiyi öne çıkar</strong> butonuna dokunur; hedefinizi (profil ziyareti, web sitesi ya da mesaj),
+            kitlenizi, bütçenizi ve süreyi seçersiniz. Birkaç dakikada reklamınız incelemeye gönderilir.
+          </p>
+          <p>
+            Bu yöntem hızlıdır ama sınırlıdır: detaylı hedefleme, A/B testi, yeniden pazarlama kitleleri ve satış
+            dönüşümü takibi gibi seçenekler ya yoktur ya da çok kısıtlıdır. Kısa süreli bir deneme için uygundur; ancak
+            düzenli müşteri kazanmak istiyorsanız Reklam Yöneticisi'ni kullanmanız gerekir.
+          </p>
+
+          <h2>Yöntem 2: Meta Reklam Yöneticisi ile adım adım reklam kurulumu</h2>
+
+          <h3>1. Reklam Yöneticisi'ni açın</h3>
+          <p>
+            Bilgisayardan <strong>adsmanager.facebook.com</strong> adresine gidin ve doğru reklam hesabının seçili olduğundan
+            emin olun. Sol üstteki yeşil <strong>Oluştur</strong> butonuna tıklayın.
+          </p>
+
+          <h3>2. Kampanya hedefini seçin</h3>
+          <p>Meta altı temel kampanya hedefi sunar. Doğru hedef, Meta'nın reklamınızı kime göstereceğini belirler:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Hedef</th><th>Ne zaman seçilmeli?</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Bilinirlik</td><td>Markanızı olabildiğince çok kişiye göstermek istediğinizde.</td></tr>
+                <tr><td>Trafik</td><td>Web sitenize veya Instagram profilinize ziyaretçi çekmek istediğinizde.</td></tr>
+                <tr><td>Etkileşim</td><td>Beğeni, yorum, video izlenmesi veya <strong>mesaj</strong> (DM/WhatsApp) almak istediğinizde.</td></tr>
+                <tr><td>Potansiyel müşteriler</td><td>Form doldurma, arama veya mesajla müşteri talebi toplamak istediğinizde.</td></tr>
+                <tr><td>Uygulama tanıtımı</td><td>Mobil uygulamanızın indirilmesini istediğinizde.</td></tr>
+                <tr><td>Satışlar</td><td>E-ticaret sitenizde satış veya sepete ekleme gibi dönüşümler istediğinizde.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tip-box">
+            <p><strong>İpucu:</strong> Hizmet işletmelerinde (kuaför, klinik, ajans, tamir servisi) en hızlı sonucu genellikle <em>Etkileşim → Mesajlar</em> veya <em>Potansiyel müşteriler</em> hedefi verir. Müşteri doğrudan size WhatsApp ya da DM'den yazar.</p>
+          </div>
+
+          <h3>3. Bütçe ve takvimi belirleyin</h3>
+          <p>
+            <strong>Günlük bütçe</strong> her gün harcanacak ortalama tutarı, <strong>toplam bütçe</strong> ise kampanya
+            süresi boyunca harcanacak tutarı belirler. Yeni başlıyorsanız günlük bütçeyle başlayıp ilk sonuçlara göre
+            artırmak daha güvenlidir. Meta'nın reklamlarınızı optimize edebilmesi için yeterli veri toplaması gerekir;
+            çok düşük bütçeler bu süreci uzatır.
+          </p>
+
+          <h3>4. Hedef kitlenizi oluşturun</h3>
+          <p>Reklam seti düzeyinde kime ulaşacağınızı seçersiniz:</p>
+          <ul>
+            <li><strong>Konum:</strong> Tüm Türkiye, belirli şehirler veya işletmenizin çevresindeki bir yarıçap.</li>
+            <li><strong>Yaş ve cinsiyet:</strong> Müşteri profilinize göre daraltın ama gereğinden fazla kısıtlamayın.</li>
+            <li><strong>Detaylı hedefleme:</strong> İlgi alanları ve davranışlar (örneğin moda, fitness, ev dekorasyonu).</li>
+            <li><strong>Özel hedef kitleler:</strong> Web sitenizi ziyaret edenler, Instagram profilinizle etkileşime geçenler veya müşteri listeniz.</li>
+            <li><strong>Benzer hedef kitleler:</strong> Mevcut müşterilerinize benzeyen yeni kişiler.</li>
+          </ul>
+          <p>
+            Meta'nın <strong>Advantage+ hedef kitle</strong> seçeneği, verdiğiniz ipuçlarını başlangıç noktası alıp
+            kitleyi yapay zekâ ile genişletir. Yeterli dönüşüm verisi olan hesaplarda genellikle iyi sonuç verir.
+          </p>
+
+          <h3>5. Reklam alanlarını (yerleşimleri) seçin</h3>
+          <p>
+            Sadece Instagram'da görünmek istiyorsanız <strong>Manuel yerleşimler</strong> seçeneğiyle Facebook'u kapatıp
+            Instagram akışı, Hikâyeler, Reels ve Keşfet alanlarını işaretleyin. Ancak <strong>Advantage+ yerleşimler</strong>
+            (tüm alanlar) çoğu zaman daha düşük maliyet getirir; çünkü Meta bütçeyi en ucuz sonuç veren alana kaydırır.
+          </p>
+
+          <h3>6. Reklamı oluşturun: görsel, video ve metin</h3>
+          <p>Reklam düzeyinde Instagram hesabınızı seçin, ardından formatı belirleyin:</p>
+          <ul>
+            <li><strong>Tek görsel veya video:</strong> Akış için 1:1 (kare) veya 4:5 (dikey) oran; Hikâye ve Reels için 9:16 (1080×1920 piksel).</li>
+            <li><strong>Karusel:</strong> Birden fazla ürünü veya bir hizmetin adımlarını kaydırmalı kartlarla gösterin.</li>
+            <li><strong>Mevcut gönderi:</strong> İyi etkileşim almış bir gönderiyi reklama dönüştürün.</li>
+          </ul>
+          <p>
+            <strong>Ana metin</strong> kısa ve net olmalı; ilk cümle merak uyandırmalı çünkü uzun metinler
+            <em>devamını gör</em> ile kesilir. <strong>Harekete geçirici buton</strong> (Mesaj Gönder, Daha Fazla Bilgi Al,
+            Şimdi Alışveriş Yap) hedefinize uygun olsun.
+          </p>
+          <div class="tip-box">
+            <p><strong>İpucu:</strong> Videonun ilk 2-3 saniyesi kritik. Kullanıcı kaydırmadan önce ürününüzü, faydayı veya bir soruyu hemen gösterin. Sesi kapalı izleyenler için videoya mutlaka altyazı ekleyin.</p>
+          </div>
+
+          <h3>7. Takibi kurun ve yayınlayın</h3>
+          <p>
+            Web sitenize trafik veya satış için reklam veriyorsanız <strong>Meta Pixel</strong>'in sitenizde kurulu
+            olduğundan emin olun. Pixel olmadan reklamdan kaç kişinin form doldurduğunu veya satın aldığını göremezsiniz.
+            Her şey hazırsa <strong>Yayınla</strong> butonuna basın. Reklamlar Meta'nın inceleme sürecinden geçer;
+            bu genellikle birkaç saat içinde, çoğu zaman 24 saatten kısa sürede tamamlanır.
+          </p>
+
+          <h2>Reklamınız yayına girdikten sonra ne yapmalısınız?</h2>
+          <ul>
+            <li><strong>İlk günlerde sık değişiklik yapmayın.</strong> Meta her reklam seti için bir <em>öğrenme aşaması</em>nden geçer; bu sırada yapılan büyük değişiklikler öğrenmeyi sıfırlar.</li>
+            <li><strong>Doğru metriklere bakın.</strong> Beğeniden çok sonuç başına maliyet, tıklama oranı (CTR) ve dönüşüm sayısı önemlidir.</li>
+            <li><strong>Test edin.</strong> Aynı kitlede 2-3 farklı görsel veya metin deneyin; kazananı bırakıp diğerlerini kapatın.</li>
+            <li><strong>Mesajlara hızlı dönün.</strong> Mesaj reklamlarında cevap süresi dönüşümü doğrudan etkiler; bunun için <a href="/otomasyon/">WhatsApp ve Instagram otomasyonu</a> büyük fark yaratır.</li>
+          </ul>
+
+          <h2>Instagram reklamlarında sık yapılan 6 hata</h2>
+          <ol>
+            <li><strong>Yanlış kampanya hedefi:</strong> Satış isterken Etkileşim hedefi seçmek; Meta size beğenen ama satın almayan kişiler getirir.</li>
+            <li><strong>Çok dar hedef kitle:</strong> Aşırı daraltılmış kitleler reklam maliyetini yükseltir.</li>
+            <li><strong>Tek reklamla yetinmek:</strong> Test edilmeyen tek bir görsel, kampanyanın kaderini şansa bırakır.</li>
+            <li><strong>Pixel kurmamak:</strong> Ölçmediğiniz şeyi iyileştiremezsiniz.</li>
+            <li><strong>Erken pes etmek:</strong> İlk 2-3 günün sonuçları yanıltıcı olabilir; karar vermeden önce yeterli veri toplayın.</li>
+            <li><strong>Zayıf profil:</strong> Reklamı tıklayan kişi profilinize bakar; düzensiz ve boş bir profil güveni azaltır. Bu yüzden <a href="/sosyal-medya-yonetimi/">sosyal medya yönetimi</a> ile reklam birlikte daha iyi çalışır.</li>
+          </ol>
+
+          <h2>Sonuç</h2>
+          <p>
+            Instagram reklamı vermek için profesyonel hesap, Facebook sayfası ve bir ödeme yöntemi yeterli. Asıl fark;
+            doğru hedefi seçmekte, kitleyi iyi kurgulamakta, dikkat çeken kreatifler hazırlamakta ve sonuçları düzenli
+            optimize etmekte ortaya çıkar. Bu süreçle uğraşmak yerine işinize odaklanmak isterseniz kampanyalarınızı
+            sizin için uçtan uca yönetebiliriz.
+          </p>
+---FAQ---
+Instagram reklamı için minimum bütçe ne kadar?|Meta oldukça düşük günlük bütçelerle reklam vermeye izin verir; ancak anlamlı sonuç ve optimizasyon için bütçenin hedefinize ve sektörünüze göre belirlenmesi gerekir. Küçük bir bütçeyle başlayıp sonuçlara göre artırmak en güvenli yoldur.
+Instagram reklamı kaç saatte onaylanır?|Reklamların çoğu birkaç saat içinde, genellikle 24 saatten kısa sürede incelenip onaylanır. Yoğun dönemlerde veya ek inceleme gerektiğinde bu süre uzayabilir.
+Kişisel hesapla Instagram reklamı verilebilir mi?|Hayır. Reklam vermek için hesabınızı ücretsiz olarak profesyonel hesaba (işletme veya içerik üreticisi) çevirmeniz gerekir.
+Öne çıkar butonu mu, Reklam Yöneticisi mi?|Hızlı ve basit bir deneme için öne çıkar yeterlidir. Detaylı hedefleme, test, yeniden pazarlama ve satış takibi istiyorsanız Meta Reklam Yöneticisi'ni kullanmalısınız.
